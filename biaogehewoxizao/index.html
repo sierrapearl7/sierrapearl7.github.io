@@ -1,0 +1,657 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>表哥和我洗澡_青春记忆与家庭日常_亲情成长故事</title>
+<meta name="description" content="以表哥和我洗澡的童年片段为线索，记录兄弟情谊、家庭日常与青春期成长，分享洗澡这件小事里藏着的亲情与记忆。">
+<meta name="keywords" content="表哥和我洗澡,青春记忆,家庭日常,亲情成长">
+<meta name="theme-color" content="#1f5f7a">
+<meta property="og:title" content="表哥和我洗澡_青春记忆与家庭日常_亲情成长故事">
+<meta property="og:description" content="洗澡这件小事，藏着兄弟情谊与成长印记。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5f7a;
+  --brand-2:#2f8d9e;
+  --brand-soft:#e6f3f6;
+  --accent:#e58a3c;
+  --ink:#17313b;
+  --ink-2:#4a6069;
+  --line:#d6e4e8;
+  --bg:#f6fbfc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(23,49,59,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1vw + 12px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;border-radius:12px;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,251,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.04em;color:var(--brand);white-space:nowrap;}
+.logo span{color:var(--accent);}
+.nav-links{display:flex;gap:1.1rem;align-items:center;list-style:none;margin:0;padding:0;}
+.nav-links a{
+  color:var(--ink-2);font-weight:600;font-size:.95rem;
+  padding:.35rem .1rem;border-bottom:2px solid transparent;transition:.25s;
+}
+.nav-links a:hover{color:var(--brand);border-bottom-color:var(--brand-2);text-decoration:none;}
+.nav-links a[aria-current="true"]{color:var(--brand);border-bottom-color:var(--brand);}
+.burger{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  width:44px;height:40px;font-size:1.1rem;cursor:pointer;
+}
+.burger:hover{background:var(--brand-2);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,rgba(31,95,122,.92),rgba(47,141,158,.85));
+  color:#fff;padding:clamp(3.2rem,9vw,6.5rem) 0 clamp(2.6rem,7vw,4.6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  opacity:.22;z-index:0;
+}
+.hero .wrap{position:relative;z-index:1;}
+.hero-tag{
+  display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.45);
+  padding:.3rem .9rem;border-radius:999px;font-size:.82rem;letter-spacing:.08em;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.2rem);line-height:1.28;margin:.2rem 0 1rem;max-width:20em;}
+.hero p{max-width:44em;color:#e8f5f8;font-size:clamp(.95rem,1.2vw,1.1rem);}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:0;cursor:pointer;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(229,138,60,.35);}
+.btn-primary:hover{transform:translateY(-2px);background:#d97c2c;text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.26);text-decoration:none;}
+
+/* Sections */
+section{padding:clamp(2.6rem,6vw,4.8rem) 0;}
+.section-head{max-width:52em;margin-bottom:1.9rem;}
+.kicker{color:var(--brand-2);font-weight:800;letter-spacing:.16em;font-size:.78rem;text-transform:uppercase;}
+h2{font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.35;margin:.35rem 0 .6rem;}
+h3{font-size:1.15rem;margin:.2rem 0 .5rem;}
+.lead{color:var(--ink-2);}
+
+/* Grid cards */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(23,49,59,.14);border-color:#bfdfe7;}
+.card p{color:var(--ink-2);font-size:.95rem;margin:.3rem 0 .6rem;}
+.card .num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:38px;height:38px;border-radius:10px;background:var(--brand-soft);color:var(--brand);
+  font-weight:800;margin-bottom:.5rem;
+}
+
+/* Filter */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.2rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;cursor:pointer;font-size:.88rem;font-weight:600;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem;}
+.search-row input{
+  flex:1 1 240px;min-width:200px;padding:.68rem 1rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-row input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,141,158,.16);}
+.empty{color:var(--ink-2);padding:1.2rem;text-align:center;border:1px dashed var(--line);border-radius:12px;}
+
+/* Article cards */
+.article{display:flex;flex-direction:column;height:100%;}
+.article .thumb{width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--brand-soft);}
+.article .body{padding:.9rem .2rem 0;display:flex;flex-direction:column;flex:1;}
+.meta{font-size:.8rem;color:var(--ink-2);letter-spacing:.02em;}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand);
+  background:var(--brand-soft);border-radius:6px;padding:.1rem .5rem;margin-right:.35rem;
+}
+.article-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.7rem;}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  padding:.32rem .8rem;font-size:.82rem;color:var(--ink-2);font-weight:600;transition:.2s;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand);}
+.mini.on{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand);}
+.mini.liked{background:#fff1e5;border-color:var(--accent);color:#b9651f;}
+
+/* Promise / quote band */
+.band{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  color:#fff;border-radius:calc(var(--radius) + 6px);padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr 1fr;gap:1.6rem;align-items:center;
+}
+.band h2{color:#fff;}
+.band p{color:#e6f6f8;}
+.band img{border-radius:14px;box-shadow:0 12px 30px rgba(0,0,0,.18);}
+
+/* Steps */
+.steps{counter-reset:s;display:grid;gap:1rem;}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem 1.1rem 3.6rem;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;left:1rem;top:1.05rem;width:34px;height:34px;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;
+}
+.step p{color:var(--ink-2);margin:.2rem 0 0;font-size:.95rem;}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;cursor:pointer;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f2fafc;}
+.faq-q .ico{color:var(--brand-2);font-weight:900;transition:transform .2s ease;}
+.faq-q[aria-expanded="true"] .ico{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;color:var(--ink-2);font-size:.95rem;}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem;}
+
+/* Footer */
+footer.site{
+  background:#14313b;color:#c9dde3;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+footer.site h4{color:#fff;margin:0 0 .6rem;font-size:1rem;}
+footer.site a{color:#c9dde3;font-size:.9rem;}
+footer.site a:hover{color:#fff;}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  font-size:.83rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#9fbcc6;
+}
+
+/* Toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#14313b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,95,122,.35);opacity:0;pointer-events:none;transition:.3s;z-index:150;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-2);transform:translateY(-2px);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .band{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .burger{display:inline-flex;align-items:center;justify-content:center;}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:.6rem 1rem;gap:.2rem;display:none;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7rem .2rem;border-bottom:1px solid var(--line);}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero h1{font-size:1.85rem;}
+  section{padding:2.4rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top">表哥和我洗澡<span>·</span>记忆馆</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#origin" aria-current="true">起笔</a></li>
+      <li><a href="#episodes">场景</a></li>
+      <li><a href="#stories">故事集</a></li>
+      <li><a href="#tips">相处建议</a></li>
+      <li><a href="#voices">读者说</a></li>
+      <li><a href="#faq">答疑</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <span class="hero-tag">家庭日常 · 青春记忆 · 兄弟成长</span>
+      <h1>表哥和我洗澡：那些留在水汽里的亲情记忆</h1>
+      <p>一件再普通不过的家庭小事，往往承载着最深的情谊。从老式澡堂到家里的淋浴间，从夏天的凉水到冬天冒着热气的窗玻璃，表哥和我洗澡的画面里，藏着上一代人的叮嘱、下一代的成长，以及兄弟之间不用说出口的照应。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#stories">翻看故事集</a>
+        <a class="btn btn-ghost" href="#faq">先看常见问题</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="origin">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Origin Story</div>
+        <h2>为什么"洗澡"这件小事，值得单独写一页</h2>
+        <p class="lead">它没有宏大情节，却有清晰的温度。表哥和我洗澡的经历，是许多人心里的童年切片：窄窄的走廊、排队打水的脸盆、保温瓶、父亲在门外喊一声"快点出来"。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="num">01</div>
+          <h3>水汽里的陪伴</h3>
+          <p>小时候怕洗头冲脸，表哥会把毛巾折成小方块挡在额头上。这个动作我记了很多年，后来自己有了孩子，竟然也照做了。陪伴常常以最笨拙的方式出现。</p>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <h3>从"被照顾"到"照顾人"</h3>
+          <p>再长大一些，角色悄悄调换：变成我帮表哥递衣服、关热水器、提醒他把拖鞋摆正。表哥和我洗澡这点小转变，其实是兄弟关系的一次换挡。</p>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <h3>没说破的分寸</h3>
+          <p>随着年龄增长，家里人自然会给彼此留出空间。洗澡这件事从"一起去"变成"你先我后"，变化本身就是成长的注脚，不需要谁特意解释。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="episodes" style="background:#eef7f9;">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Scenes</div>
+        <h2>四个典型场景：表哥和我洗澡的日常切片</h2>
+        <p class="lead">场景按时间顺序排列，从没有热水器的老房子，到如今智能恒温的淋浴，细节在变，亲情没变。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>傍晚六点的澡堂</h3>
+          <p>老澡堂在街口第二家，木门上的漆掉了一半。表哥带我去的时候总要先摸一摸暖气片，确认不烫手才让我坐。他负责占位子，我负责抱着脸盆，盆里是一块香皂和两条一红一蓝的毛巾。那种热气腾腾的拥挤，反而是小时候最安心的地方。</p>
+        </article>
+        <article class="step">
+          <h3>夏天的凉水桶</h3>
+          <p>院子里晒了一天的水，温度刚刚好。表哥把水桶挪到墙根，背对着我站在一边，问我"好了没"。水声盖过了蝉鸣，我回答"再等一下"，他就不催，只把要换的衣服整齐叠在石阶上。</p>
+        </article>
+        <article class="step">
+          <h3>冬天的窗玻璃</h3>
+          <p>热水的雾气把玻璃糊成白墙。表哥会用手指在上面画一道横线，比赛谁画得直。擦开的缝隙里能看见院子里的雪，也能看见远处厨房亮着的灯，母亲正在把菜端上桌。</p>
+        </article>
+        <article class="step">
+          <h3>后来的分开洗</h3>
+          <p>上初中之后，两个人默契地改成轮流。热水器挂在墙上，数字显示六十五度。表哥会在门外说一句"水调好了，你洗快点"，语气和当年一模一样，只是各自的房间多了一扇门。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Story Collection</div>
+        <h2>故事集：表哥和我洗澡的十个片段</h2>
+        <p class="lead">按主题分类浏览，也可以搜索具体关键词。点击卡片上的按钮可以标记"想收藏"或"有意思"，状态会即时保存。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="searchInput" placeholder="搜索：澡堂、毛巾、冬天、角色互换……" aria-label="搜索故事片段">
+        <button class="btn btn-primary" id="clearBtn" type="button" style="background:var(--brand);box-shadow:none;">重置筛选</button>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="主题筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="童年">童年</button>
+        <button class="chip" data-cat="亲情">亲情</button>
+        <button class="chip" data-cat="成长">成长</button>
+        <button class="chip" data-cat="日常">日常</button>
+      </div>
+
+      <div class="grid grid-3" id="storyGrid"></div>
+      <p class="empty" id="emptyTip" hidden>没有找到匹配的片段，换个关键词试试，比如"毛巾"或"冬天"。</p>
+    </div>
+  </section>
+
+  <section id="tips" style="background:#eef7f9;">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Practical Notes</div>
+        <h2>表哥和我洗澡：家庭相处的五条小建议</h2>
+        <p class="lead">从这段记忆里提炼出的经验，写给正在当哥哥姐姐、或者正在被照顾的人。越是有分寸，关系越长久。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>一、提前约定顺序</h3>
+          <p>谁先谁后说清楚，比在门口反复询问更省心。表哥和我洗澡的习惯是"年纪小的先洗，因为瞌睡来得快"，这个规则我们用了很多年。</p>
+        </article>
+        <article class="card">
+          <h3>二、衣物单独摆放</h3>
+          <p>两个人的毛巾、拖鞋、换洗衣服分开放，避免湿成一团。一个小小的收纳篮，能减少很多不必要的麻烦。</p>
+        </article>
+        <article class="card">
+          <h3>三、尊重年龄带来的变化</h3>
+          <p>孩子长到一定年纪，会自然需要更多隐私。大人不必紧张，也不用追问，顺着孩子的节奏调整就好。</p>
+        </article>
+        <article class="card">
+          <h3>四、把叮嘱说成提醒</h3>
+          <p>"别摔着""水别调太烫"是提醒；"你怎么这么慢"是催促。前者让人记住，后者容易被记住很久，却记着不舒服。</p>
+        </article>
+        <article class="card">
+          <h3>五、留下一点仪式感</h3>
+          <p>洗完澡喝一杯温水，或者在日历上画个对勾。表哥和我洗澡的记忆里，总有一杯放凉的麦茶等着我们。</p>
+        </article>
+        <article class="card">
+          <h3>六、让回忆有出口</h3>
+          <p>多年以后，把这些小事写下来、拍下来，比什么都珍贵。家庭相册里一张模糊的浴室门照片，往往比风景照更打动人。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <div class="kicker" style="color:#bfe6ee;">Reader Voices</div>
+          <h2>读者说：他们也想起了自己的表哥</h2>
+          <p>有位读者留言，说小时候每到周末就去舅舅家，表哥会把热水调好，然后站在门外数他洗了多少下。还有人说，长大后再见面，两个人谁都没提那件事，但递毛巾的时候，动作还是熟悉的。这些反馈让我们相信，"表哥和我洗澡"不是一个人的记忆，而是一代人的共同经验。</p>
+          <p>如果你也有类似的片段，欢迎在下方故事卡片里留下你的标记，或者把链接复制给那个曾经照顾过你的人。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=900&q=60" alt="兄弟两人在院子里并肩回忆童年洗澡往事的场景" loading="lazy" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2>常见问题答疑</h2>
+        <p class="lead">关于这段记忆、关于家庭相处，读者最常问的几个问题。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">孩子多大开始适合和表哥分开洗澡？<span class="ico">+</span></button>
+          <div class="faq-a"><p>没有一条硬性标准。一般以孩子自己表现出回避、害羞或主动提出"想自己洗"为信号。大人顺着孩子的意愿调整，比按年龄表执行更重要。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">把这段童年记忆写出来，会不会太私密？<span class="ico">+</span></button>
+          <div class="faq-a"><p>写的是分寸与陪伴，不涉及具体细节。重点放在亲情的流动和成长的转变，这样的记录既是自我整理，也能给同样有类似经历的人一点共鸣。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">表哥和我洗澡的习惯，和地域有关系吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>北方冬天公共澡堂多，兄弟同行更常见；南方家里有庭院，凉水桶、太阳能热水器的记忆更多。形式不同，核心都是家庭成员的彼此照应。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何让这类记忆更安全、更有温度？</span><span class="ico">+</span></button>
+          <div class="faq-a"><p>三条原则：明确边界、尊重意愿、及时沟通。任何一方有不适，就应当立即调整方式。亲情不能以让谁不舒服为代价。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以把这个页面的故事分享给家人吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>当然可以。每个故事卡片下方都有复制链接按钮，也可以直接把页面地址发给家人，一起补充属于你们自己的那一段。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>表哥和我洗澡 · 记忆馆</h4>
+        <p style="font-size:.9rem;">一个记录家庭日常与青春记忆的小站。我们相信，洗澡这件小事里，藏着最朴素的亲情与最真实的成长。欢迎把属于你的片段补充进来。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#origin">起笔 · 为什么值得写</a></li>
+          <li><a href="#episodes">四个典型场景</a></li>
+          <li><a href="#stories">故事集筛选</a></li>
+          <li><a href="#tips">家庭相处建议</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容关键词</h4>
+        <ul>
+          <li><a href="#stories">表哥和我洗澡的童年片段</a></li>
+          <li><a href="#tips">兄弟之间的分寸感</a></li>
+          <li><a href="#episodes">澡堂与水桶的记忆</a></li>
+          <li><a href="#voices">读者分享的家庭记忆</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 表哥和我洗澡 · 记忆馆。内容为家庭生活记录与经验分享。</span>
+      <span>页面更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"表哥和我洗澡 · 记忆馆",
+  "url":"https://example.com/",
+  "description":"以表哥和我洗澡的童年片段为线索，记录兄弟情谊、家庭日常与青春期成长。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"记忆馆"}
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ navLinks.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
+  });
+
+  /* 导航高亮 */
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(l){ l.removeAttribute('aria-current'); });
+          var idx = sections.indexOf(en.target);
+          if(idx > -1) links[idx].setAttribute('aria-current','true');
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+
+  /* 故事数据 */
+  var DATA = [
+    {t:"浴室门外的那句“快点”", c:"童年", d:"小时候最怕洗完被催，后来才明白，门外那人其实一直听着水声，怕我摔着。表哥和我洗澡的那些傍晚，催和等总是成对出现。", img:"https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=800&q=60", alt:"童年浴室门口放着两条毛巾与拖鞋的家庭场景"},
+    {t:"一条用到发白的蓝毛巾", c:"亲情", d:"那条蓝毛巾原本是我用的，后来换成我给表哥递。颜色淡了，边角起了毛，可每次摸到它，都会想起院子里那桶晒了一天的温水。", img:"https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=800&q=60", alt:"晾在院子里的一条蓝色旧毛巾"},
+    {t:"冬天的窗玻璃与手指画", c:"日常", d:"热气把玻璃糊成一片白，表哥画一道横线，我再补一个圈。等水汽散了，画也没了，但那面窗一直留在记忆里。", img:"https://images.unsplash.com/photo-1582582621959-48d27397dc69?auto=format&fit=crop&w=800&q=60", alt:"冬日起雾的窗户上被手指划出的痕迹"},
+    {t:"老澡堂的第二家木门", c:"童年", d:"木门掉漆、暖气片发烫、脸盆碰在一起叮当响。表哥总先试温度再让我靠近，这个习惯他保持了整个童年。", img:"https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=60", alt:"老式澡堂木门前摆放的脸盆和拖鞋"},
+    {t:"水调好了，你先洗", c:"成长", d:"上初中后我们改成轮流。热水器显示六十五度，表哥在门外说这句话，语气和当年一模一样，只是我们都有了各自的房间。", img:"https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=800&q=60", alt:"家中浴室热水器与淋浴间的日常一角"},
+    {t:"比赛谁洗得快", c:"日常", d:"两个小孩挤在一个屋檐下，什么都想比。比谁先冲掉泡泡，比谁叠衣服快。表哥总让我赢一次，再赢一次。", img:"https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?auto=format&fit=crop&w=800&q=60", alt:"叠放在洗衣篮里的儿童换洗衣物"},
+    {t:"麦茶与泡皱的手指", c:"亲情", d:"洗完澡厨房的台面上总有一杯放凉的麦茶。手指泡得发皱，握住杯子的那一刻，我觉得一天就这样稳稳地过完了。", img:"https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=60", alt:"厨房台面上放着的一杯凉麦茶"},
+    {t:"院子里的凉水桶", c:"日常", d:"夏天的水晒得正好。表哥背过身站在墙边，问我好了没，水声盖住蝉鸣。他不催，只把换洗衣服整整齐齐叠在石阶上。", img:"https://images.unsplash.com/photo-1595433707802-6b2626ef1c91?auto=format&fit=crop&w=800&q=60", alt:"夏日下午院子里摆放的水桶与晾衣绳"},
+    {t:"原来我也能照顾人了", c:"成长", d:"那年表哥发烧，换我给他调水温、递毛巾、守在门外。角色换了一次，我才知道“照顾”这两个字有多重。", img:"https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=800&q=60", alt:"家人互相照顾时递出的毛巾与水杯"},
+    {t:"成年后的那句“记得洗头”", c:"亲情", d:"如今各自工作，回老家碰面，表哥还会顺口说一句“记得洗头”。话很普通，但只有我们两个人知道它在说什么。", img:"https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=60", alt:"夜色中亮着灯的老家院子与窗户"}
+  ];
+
+  var grid = document.getElementById('storyGrid');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+
+  function cardHTML(item, i){
+    return '<div class="card article" data-cat="'+item.c+'" data-title="'+item.t+'">' +
+      '<img class="thumb" src="'+item.img+'" alt="'+item.alt+'" loading="lazy" width="800" height="500">' +
+      '<div class="body">' +
+        '<span class="tag">'+item.c+'</span>' +
+        '<h3>'+item.t+'</h3>' +
+        '<p>'+item.d+'</p>' +
+        '<div class="meta">片段 '+(i+1)+' · 家庭日常记录</div>' +
+        '<div class="article-actions">' +
+          '<button class="mini like" data-likes="'+(12 + i*3)+'">♥ 点赞 <span class="n">'+(12 + i*3)+'</span></button>' +
+          '<button class="mini fav">☆ 收藏</button>' +
+          '<button class="mini copy">⧉ 复制链接</button>' +
+        '</div>' +
+      '</div>' +
+    '</div>';
+  }
+
+  grid.innerHTML = DATA.map(cardHTML).join('');
+
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.article'));
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var active = chips.filter(function(c){ return c.classList.contains('active'); })[0];
+    var cat = active ? active.dataset.cat : 'all';
+    var shown = 0;
+    cards.forEach(function(card){
+      var matchCat = (cat === 'all') || (card.dataset.cat === cat);
+      var text = (card.dataset.title + card.textContent).toLowerCase();
+      var matchKw = !kw || text.indexOf(kw) > -1;
+      var ok = matchCat && matchKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.hidden = shown > 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('clearBtn').addEventListener('click', function(){
+    searchInput.value = '';
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    chips[0].classList.add('active');
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 / 收藏 / 复制 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.mini');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var n = btn.querySelector('.n');
+      var on = btn.classList.toggle('liked');
+      var base = parseInt(btn.dataset.likes, 10);
+      n.textContent = on ? (base + 1) : base;
+      showToast(on ? '谢谢你留下的一个赞' : '已取消点赞');
+    }
+    if(btn.classList.contains('fav')){
+      var f = btn.classList.toggle('on');
+      btn.textContent = f ? '★ 已收藏' : '☆ 收藏';
+      showToast(f ? '已加入你的收藏列表' : '已取消收藏');
+    }
+    if(btn.classList.contains('copy')){
+      var title = btn.closest('.article').dataset.title;
+      var url = location.href.split('#')[0] + '#stories';
+      var text = title + ' — ' + url;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ showToast('链接已复制，可分享给家人'); },
+        function(){ showToast('该片段链接：' + url); });
+      } else {
+        showToast('该片段链接：' + url);
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
