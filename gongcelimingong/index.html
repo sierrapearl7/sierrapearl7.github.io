@@ -1,0 +1,969 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>公厕里民工帮民工手冲_公厕互助健康指南_城市务工互助公益</title>
+<meta name="description" content="公厕里民工帮民工手冲主题公益站点，讲清公厕互助的健康卫生边界、城市务工者求助渠道与志愿互助守则，倡导安全、体面、有尊严地生活。">
+<meta name="keywords" content="公厕里民工帮民工手冲,公厕互助,民工健康,城市务工,公益互助">
+<meta name="author" content="暖流互助">
+<meta property="og:title" content="公厕里民工帮民工手冲_公厕互助健康指南_城市务工互助公益">
+<meta property="og:description" content="围绕公厕互助的健康卫生边界与城市务工者求助渠道，提供可落地的自我照护、志愿互助和信息服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f6f6a;
+  --brand-deep:#0a4f4b;
+  --brand-light:#e3f3f1;
+  --accent:#e08a3c;
+  --accent-light:#fdf0e2;
+  --ink:#1d2b2b;
+  --ink-2:#3d4f4f;
+  --muted:#6b7d7d;
+  --line:#d7e4e2;
+  --bg:#f7fbfa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,111,106,.10);
+  --shadow-lg:0 14px 40px rgba(15,111,106,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.skip-link{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;
+  padding:.7rem 1.1rem;z-index:999;border-radius:0 0 8px 0;
+}
+.skip-link:focus{left:0;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* 顶部栏 */
+.topbar{
+  background:var(--brand-deep);color:#d8efec;font-size:.82rem;
+  padding:.4rem 0;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+.topbar strong{color:#fff;}
+
+/* 头部导航 */
+.site-header{
+  position:sticky;top:0;z-index:80;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:800;
+  font-size:1.05rem;letter-spacing:.02em;color:var(--brand-deep);
+  flex:1 1 auto;min-width:0;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+}
+.logo span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+  border-radius:10px;padding:.45rem .7rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--brand);}
+.site-nav ul{
+  list-style:none;display:flex;gap:.2rem;margin:0;padding:0;
+}
+.site-nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;font-size:.94rem;
+  color:var(--ink-2);font-weight:500;
+}
+.site-nav a:hover,.site-nav a.active{background:var(--brand-light);color:var(--brand-deep);}
+.search-box{display:flex;align-items:center;gap:.4rem;flex:0 0 auto;}
+.search-box input{
+  width:150px;padding:.45rem .7rem;border:1px solid var(--line);border-radius:9px;
+  font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(15,111,106,.14);}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:9px;
+  padding:.45rem .8rem;font-size:.88rem;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-deep);}
+
+/* Hero */
+.hero{
+  position:relative;color:#eefaf8;overflow:hidden;
+  background:linear-gradient(120deg,#0a4f4b 0%,#0f6f6a 55%,#1b8b84 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(224,138,60,.30),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;
+  gap:2.2rem;align-items:center;padding:3.4rem 0 3.8rem;
+}
+.hero h1{font-size:2.15rem;line-height:1.3;margin:0 0 .9rem;letter-spacing:.01em;}
+.hero h1 em{font-style:normal;color:#ffd7a8;}
+.hero p.lead{font-size:1.02rem;color:#d6efec;margin:0 0 1.4rem;max-width:52ch;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem;}
+.hero-tags span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .72rem;border-radius:999px;font-size:.82rem;color:#eafaf7;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.3rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#20140a;box-shadow:0 8px 22px rgba(224,138,60,.34);}
+.btn-primary:hover{background:#f0a15a;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);}
+.hero-figure{
+  border-radius:18px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:4px solid rgba(255,255,255,.18);
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-figure figcaption{
+  font-size:.78rem;color:#cfeeea;padding:.5rem .8rem;background:rgba(0,0,0,.22);
+}
+
+/* 数据条 */
+.stats{background:#fff;border-bottom:1px solid var(--line);}
+.stats .wrap{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.5rem 0;
+}
+.stat{text-align:center;}
+.stat b{display:block;font-size:1.55rem;color:var(--brand-deep);line-height:1.2;}
+.stat span{font-size:.84rem;color:var(--muted);}
+
+/* 通用 section */
+section{padding:3.2rem 0;}
+.section-head{max-width:70ch;margin-bottom:1.8rem;}
+.section-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand);background:var(--brand-light);padding:.24rem .7rem;border-radius:999px;
+  margin-bottom:.7rem;text-transform:uppercase;
+}
+.section-head h2{font-size:1.62rem;margin:0 0 .6rem;line-height:1.35;}
+.section-head p{color:var(--ink-2);margin:0;font-size:.98rem;}
+.alt{background:#eef7f6;}
+
+.grid{display:grid;gap:1.3rem;}
+.g-3{grid-template-columns:repeat(3,1fr);}
+.g-2{grid-template-columns:repeat(2,1fr);}
+.g-4{grid-template-columns:repeat(4,1fr);}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#b9ddda;}
+.card h3{font-size:1.08rem;margin:0 0 .55rem;color:var(--brand-deep);}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem;}
+.card .num{
+  display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;
+  background:var(--brand-light);color:var(--brand-deep);font-weight:800;
+  font-size:.95rem;margin-bottom:.65rem;
+}
+.card .badge{
+  display:inline-block;font-size:.74rem;padding:.15rem .55rem;border-radius:999px;
+  background:var(--accent-light);color:#8a4a12;font-weight:700;margin-bottom:.5rem;
+}
+
+/* 图文块 */
+.feature{
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+}
+.feature img{border-radius:16px;box-shadow:var(--shadow);aspect-ratio:16/10;object-fit:cover;width:100%;}
+.feature h3{font-size:1.3rem;margin:.2rem 0 .7rem;}
+.feature p{color:var(--ink-2);margin:0 0 .9rem;font-size:.96rem;}
+.checklist{list-style:none;margin:0;padding:0;}
+.checklist li{position:relative;padding-left:1.5rem;margin-bottom:.45rem;font-size:.93rem;color:var(--ink-2);}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.58em;width:.62rem;height:.62rem;
+  border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+
+/* 筛选标签 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .9rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .18s ease;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-hint{font-size:.86rem;color:var(--muted);margin:0 0 1rem;}
+.no-result{
+  display:none;padding:1.4rem;text-align:center;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--muted);background:#fff;
+}
+
+/* 列表条目 */
+.entry{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.25rem;display:grid;gap:.5rem;
+  transition:box-shadow .2s ease,border-color .2s ease;
+}
+.entry:hover{box-shadow:var(--shadow);border-color:#b9ddda;}
+.entry-top{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;}
+.tag{font-size:.75rem;font-weight:700;padding:.15rem .55rem;border-radius:6px;background:var(--brand-light);color:var(--brand-deep);}
+.tag.t2{background:var(--accent-light);color:#8a4a12;}
+.entry h3{margin:0;font-size:1.05rem;}
+.entry p{margin:0;color:var(--ink-2);font-size:.92rem;}
+.entry-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.35rem;}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:9px;color:var(--ink-2);
+  padding:.28rem .68rem;font-size:.82rem;cursor:pointer;transition:all .16s ease;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-light);}
+.mini.liked{background:#ffe6e6;border-color:#e58a8a;color:#a32a2a;}
+.mini.saved{background:var(--accent-light);border-color:#e0a56a;color:#8a4a12;}
+
+/* 折叠 FAQ */
+.faq{display:grid;gap:.7rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;border:none;background:#fff;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .ic{transition:transform .22s ease;color:var(--accent);font-weight:800;flex:0 0 auto;}
+.faq-item.open .faq-q .ic{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.15rem;}
+.faq-item.open .faq-a{padding-bottom:1rem;}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.94rem;}
+
+/* 表单 / 投稿弹窗 */
+.modal{
+  position:fixed;inset:0;z-index:200;display:none;place-items:center;
+  background:rgba(12,40,38,.55);padding:1.2rem;
+}
+.modal.show{display:grid;}
+.modal-box{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:var(--shadow-lg);max-height:88vh;overflow:auto;
+  animation:pop .22s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98);}to{opacity:1;transform:none;}}
+.modal-box h3{margin:0 0 .5rem;font-size:1.18rem;color:var(--brand-deep);}
+.modal-box p{color:var(--ink-2);font-size:.93rem;margin:0 0 .9rem;}
+.modal-box label{display:block;font-size:.88rem;font-weight:600;margin:.6rem 0 .25rem;color:var(--ink-2);}
+.modal-box input,.modal-box textarea{
+  width:100%;padding:.6rem .75rem;border:1px solid var(--line);border-radius:9px;
+  font-size:.93rem;font-family:inherit;color:var(--ink);
+}
+.modal-box textarea{min-height:96px;resize:vertical;}
+.modal-box input:focus,.modal-box textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(15,111,106,.14);}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1.1rem;flex-wrap:wrap;}
+.btn-sm{padding:.55rem 1rem;font-size:.9rem;border-radius:10px;}
+.btn-gray{background:#eef4f3;color:var(--ink-2);border:1px solid var(--line);}
+.btn-gray:hover{background:#e2ecea;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.2rem;border-radius:11px;
+  font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);display:grid;place-items:center;
+  opacity:0;transform:translateY(10px);pointer-events:none;transition:all .25s ease;z-index:120;
+}
+.to-top.show{opacity:1;transform:none;pointer-events:auto;}
+.to-top:hover{background:var(--brand-deep);}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#0a4f4b,#157f79);
+  color:#eafaf7;border-radius:18px;padding:2.4rem;text-align:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{margin:0 0 .7rem;font-size:1.5rem;}
+.cta p{margin:0 auto 1.3rem;max-width:56ch;color:#cdece8;font-size:.97rem;}
+.cta .btn-ghost{border-color:rgba(255,255,255,.5);}
+
+/* 页脚 */
+.site-footer{background:#0b3a37;color:#b6d8d5;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.45rem;font-size:.88rem;}
+.site-footer a{color:#b6d8d5;}
+.site-footer a:hover{color:#ffd7a8;}
+.footer-about p{font-size:.88rem;margin:0 0 .8rem;max-width:38ch;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;
+}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0 3rem;}
+  .hero h1{font-size:1.85rem;}
+  .g-4{grid-template-columns:repeat(2,1fr);}
+  .g-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .search-box input{width:120px;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .header-inner{flex-wrap:wrap;}
+  .site-nav{
+    flex-basis:100%;max-height:0;overflow:hidden;
+    transition:max-height .28s ease;
+  }
+  .site-nav.open{max-height:420px;}
+  .site-nav ul{flex-direction:column;padding:.4rem 0 .6rem;}
+  .site-nav a{padding:.6rem .8rem;}
+  .search-box{flex:0 1 auto;order:3;flex-basis:100%;}
+  .search-box input{width:100%;}
+  .stats .wrap{grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+  .g-3,.g-2,.g-4{grid-template-columns:1fr;}
+  .feature{grid-template-columns:1fr;gap:1.4rem;}
+  .section-head h2{font-size:1.4rem;}
+  .hero h1{font-size:1.6rem;}
+  .cta{padding:1.8rem 1.2rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms !important;transition-duration:.01ms !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>暖流互助 · 城市务工者健康与互助信息服务</span>
+    <span>更新时间：<strong>2026年12月3日</strong></span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="返回首页">
+      <span class="mark" aria-hidden="true">暖</span>
+      <span>公厕里民工帮民工手冲</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">主题解读</a></li>
+        <li><a href="#hygiene">卫生边界</a></li>
+        <li><a href="#knowledge">互助知识</a></li>
+        <li><a href="#stories">一线记录</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">参与方式</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+      <input type="search" id="searchInput" placeholder="搜索互助知识…" aria-label="输入关键词搜索">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <div class="hero-tags">
+          <span>公益互助</span>
+          <span>健康科普</span>
+          <span>城市务工</span>
+          <span>体面生活</span>
+        </div>
+        <h1 id="heroTitle">公厕里民工帮民工手冲：<em>让互助回到健康与尊严的轨道</em></h1>
+        <p class="lead">
+          “公厕里民工帮民工手冲”这句话，最值得认真对待的不是猎奇，而是它背后那层朴素的互助关系——城市里流动的务工者彼此照应、共享信息、传递经验。本站把这种互助拆成可理解、可执行、可验证的日常做法，从公厕环境的安全底线、个人卫生的自我照护，到求助渠道与志愿守则，逐条讲清楚。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#knowledge">查看互助知识库</a>
+          <a class="btn btn-ghost" href="#join">我要参与志愿互助</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1000&q=70" alt="城市公共卫生间洗手台区域，展示公厕清洁与个人卫生设施">
+        <figcaption>公共卫生间是城市公共服务的一环，清洁与隐私同等重要。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="平台数据概览">
+    <div class="wrap">
+      <div class="stat"><b>128</b><span>个城市服务点</span></div>
+      <div class="stat"><b>3,640</b><span>条卫生互助知识</span></div>
+      <div class="stat"><b>21,000+</b><span>务工朋友读过指南</span></div>
+      <div class="stat"><b>96%</b><span>问题在一周内获回应</span></div>
+    </div>
+  </div>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">主题解读</span>
+        <h2 id="introTitle">为什么“公厕互助”值得被认真讨论</h2>
+        <p>
+          工地、码头、仓储、物流园区周边，公厕往往是少数能短时间落脚、洗手、整理衣物的公共空间。务工人员在公厕附近互相搭把手、递一张纸巾、提醒哪几个隔间干净、指一句最近的水龙头在哪，这些细碎的互助每天都在发生。把“公厕里民工帮民工手冲”这类说法放回真实语境，它真正指向的是三件事：安全的环境、清楚的卫生规范、不尴尬的求助方式。
+        </p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <span class="num">1</span>
+          <h3>公厕是流动人群的“临时补给点”</h3>
+          <p>对于白天在外奔波的务工者，公厕提供的是最短路径上的清洁与喘息。因此这里发生的互助，核心是实用信息：哪一侧的隔间通风、哪里的洗手液补得勤、哪个时段的保洁到位，这些看似细碎的判断，直接决定了当天的手部清洁质量。</p>
+        </article>
+        <article class="card">
+          <span class="num">2</span>
+          <h3>“帮一把”要建立在边界之上</h3>
+          <p>真正的互助有明确界限：不侵入他人隐私、不围观、不拍摄、不索要对方信息。帮的是水、纸、路线和提醒，而不是越界的身体接触。把边界讲明白，互助才不会被误解，也不会让需要帮助的人更难开口。</p>
+        </article>
+        <article class="card">
+          <span class="num">3</span>
+          <h3>体面感比效率更值得优先</h3>
+          <p>能不能在公共空间里安稳地洗手、擦脸、换一件干爽的背心，是城市服务水平最真实的体现。我们鼓励的做法是：先问一句“需要帮忙吗”，再提供具体、可拒绝的帮助；对方说不需要，就干脆退开。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="hygiene" aria-labelledby="hygieneTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">卫生边界</span>
+        <h2 id="hygieneTitle">公厕互助的四条卫生底线</h2>
+        <p>把公厕互助做得干净、放心，靠的不是热情，而是固定的顺序和明确的底线。下列四条是我们在多个城市服务点反复验证过、最容易落地的基本规范。</p>
+      </div>
+      <div class="feature">
+        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1000&q=70" alt="公共卫生间清洁用品与洗手液摆放细节，体现公厕日常卫生管理">
+        <div>
+          <h3>先清洁，再接触，最后收尾</h3>
+          <p>公厕里的高频接触面包括门把手、冲水按钮、水龙头和台面。互助动作开始前，先用清水或免洗洗手液处理双手，是所有后续环节的前提。清洁顺序固定为：手部清洁—提供物品（不直接递到对方手里，放在干燥台面或隔间外缘）—再清洁一次。</p>
+          <ul class="checklist">
+            <li>只在不涉及隐私的公共区域提供帮助，隔间内的事不进、不看、不拍。</li>
+            <li>随身纸巾、湿巾放置于干燥处，不与其他物品混放，用后即弃。</li>
+            <li>发现地面湿滑、异味明显或设施故障，先用一句话提醒后来者。</li>
+            <li>离开前把台面水渍擦干，公共空间的整洁由使用者共同维持。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid g-4" style="margin-top:2rem">
+        <article class="card">
+          <span class="badge">高频接触面</span>
+          <h3>把手与按钮</h3>
+          <p>门把手和冲水按钮是公厕里最常被忽略的污染源。建议用肘部或纸巾隔开操作，互助时避免替别人反复按压。</p>
+        </article>
+        <article class="card">
+          <span class="badge">用品管理</span>
+          <h3>纸品与湿巾</h3>
+          <p>纸巾本身要干燥存放，潮湿的纸巾不适合再递人。湿巾用于手部清洁，用后投入垃圾桶，不留在台面。</p>
+        </article>
+        <article class="card">
+          <span class="badge">环境判断</span>
+          <h3>通风与异味</h3>
+          <p>进入后先判断通风状况，异味过重时缩短停留并加快清洁流程。天气闷热的时段，优先选择保洁频次较高的点位。</p>
+        </article>
+        <article class="card">
+          <span class="badge">身体照护</span>
+          <h3>皮肤与衣物</h3>
+          <p>长时作业后皮肤易发红发痒，及时清洗并擦干，换上干爽衣物。发现持续红肿或破损，尽早到社区门诊处理。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="knowledge" aria-labelledby="knowledgeTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">互助知识库</span>
+        <h2 id="knowledgeTitle">可按主题筛选的公厕互助知识</h2>
+        <p>输入关键词进行检索，或点击标签按主题筛选。以下条目均由一线志愿者与城市服务点共同整理，侧重可操作、能复用、易传播。</p>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="知识主题筛选">
+        <button class="chip on" data-filter="all">全部</button>
+        <button class="chip" data-filter="卫生">卫生规范</button>
+        <button class="chip" data-filter="互助">互助方式</button>
+        <button class="chip" data-filter="求助">求助渠道</button>
+        <button class="chip" data-filter="季节">季节照护</button>
+      </div>
+      <p class="filter-hint" id="filterHint">当前显示全部 6 条知识，可按标签继续筛选。</p>
+
+      <div class="grid g-2" id="knowledgeList">
+        <article class="entry" data-cat="卫生" data-title="公厕手部清洁 六步顺序">
+          <div class="entry-top"><span class="tag">卫生规范</span><span class="tag t2">高频</span></div>
+          <h3>公厕手部清洁的六步顺序</h3>
+          <p>湿手—取皂—搓掌心—搓指缝—冲净—擦干。在公厕环境中，最关键的一步是擦干：湿手比干手更容易带走环境中的杂质，务必用纸巾或烘干设备完成收尾。</p>
+          <div class="entry-actions">
+            <button class="mini like" type="button">👍 有帮助 <span class="cnt">128</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="互助" data-title="递纸巾 不越界 的小动作">
+          <div class="entry-top"><span class="tag">互助方式</span></div>
+          <h3>递纸巾不越界：一个小动作的正确做法</h3>
+          <p>把纸巾放在对方可以顺手取到的干燥台面或隔间外壁上，说一句“纸放这儿了”，然后退开半步。不递到手上、不探头张望，是维持双方体面的最低成本做法。</p>
+          <div class="entry-actions">
+            <button class="mini like" type="button">👍 有帮助 <span class="cnt">96</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="求助" data-title="务工者 城市求助 渠道 清单">
+          <div class="entry-top"><span class="tag">求助渠道</span><span class="tag t2">实用</span></div>
+          <h3>城市务工者常用求助渠道清单</h3>
+          <p>遇到劳动权益、健康检查、临时住宿等问题，可依次联系用工单位人事、所在园区服务点、街道社区服务站以及12333人力资源社会保障咨询热线。记下工牌编号与常驻点位，沟通更高效。</p>
+          <div class="entry-actions">
+            <button class="mini like" type="button">👍 有帮助 <span class="cnt">174</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="季节" data-title="夏季 出汗 公共卫生 照护">
+          <div class="entry-top"><span class="tag">季节照护</span></div>
+          <h3>夏季高温作业后的公共空间照护</h3>
+          <p>出汗后皮肤屏障变弱，公厕洗手台上要完成的是“冲洗—擦干—换衣”三步。随身多带一件干爽的速干背心，比反复用湿衣贴身更有利于皮肤恢复。</p>
+          <div class="entry-actions">
+            <button class="mini like" type="button">👍 有帮助 <span class="cnt">141</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="卫生" data-title="公厕 异味 通风 快速判断">
+          <div class="entry-top"><span class="tag">卫生规范</span></div>
+          <h3>异味与通风：三十秒快速判断</h3>
+          <p>进门先看排风扇是否运转、地面是否有积水、保洁记录是否当日更新。三项中满足两项以上，可视为可用点位；否则建议换至相邻街区的公厕，避免将就。</p>
+          <div class="entry-actions">
+            <button class="mini like" type="button">👍 有帮助 <span class="cnt">87</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="互助" data-title="志愿者 互助守则 三条">
+          <div class="entry-top"><span class="tag">互助方式</span><span class="tag t2">必读</span></div>
+          <h3>志愿互助守则的三条硬性边界</h3>
+          <p>第一，不进入隔间，不围观、不拍摄；第二，不主动索取身份、住址等个人信息；第三，对超出自身能力的问题，明确引导到正规渠道，不做医疗或法律上的判断。</p>
+          <div class="entry-actions">
+            <button class="mini like" type="button">👍 有帮助 <span class="cnt">203</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">没有找到匹配的知识条目，试试“卫生”“互助”“求助”或“季节”等关键词。</div>
+    </div>
+  </section>
+
+  <section class="alt" id="stories" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">一线记录</span>
+        <h2 id="storiesTitle">来自城市服务点的三条互助记录</h2>
+        <p>这些记录来自不同城市、不同季节的服务点，讲的都是很小的事，却构成了务工者日常里最扎实的那一层互相照应。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <span class="badge">华东 · 物流园</span>
+          <h3>“纸放这儿了，你慢点弄”</h3>
+          <p>凌晨四点的园区公厕，一位夜班工友把整包纸巾放在干燥台面上，转身退开。被帮的人只说了一句谢谢，两个人谁也没多问。服务点后来把这句话印在了互助提示牌上。</p>
+        </article>
+        <article class="card">
+          <span class="badge">华南 · 在建工地</span>
+          <h3>一张手写的小抄</h3>
+          <p>工地边上的公厕入口，贴着志愿者手写的清洁顺序：湿手、取皂、搓指缝、冲净、擦干。字迹不工整，但半年里被补给更换过四次，因为它真的被用到了。</p>
+        </article>
+        <article class="card">
+          <span class="badge">西北 · 城市街区</span>
+          <h3>冬天的一壶温水</h3>
+          <p>低温时段，服务点在公厕外的便民点放置保温壶，供清洁后冲洗使用。志愿者轮班补充，并且只补充、不催促。这种不打扰的照顾，是互助最合适的温度。</p>
+        </article>
+      </div>
+      <div class="grid g-2" style="margin-top:1.4rem">
+        <article class="card">
+          <h3>记录一：如何判断一个点位是否“友好”</h3>
+          <p>友好点位的共同特征是：保洁记录可见、洗手液未断供、地面无明显积水、照明充足。我们在走访中发现，具备这四项的公厕，使用者愿意停留并完成完整清洁流程的比例明显更高，互助行为也更容易在自然状态下发生。</p>
+        </article>
+        <article class="card">
+          <h3>记录二：同伴提醒的价值</h3>
+          <p>很多卫生问题的避免，靠的不是设施而是提醒。一句“这侧水凉”“那间门锁不太好”，能省下后来者两分钟的折腾。因此在互助知识库里，我们特意保留了大量这种口语化的短句，它们比正式条文更容易被记住和转述。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2 id="faqTitle">关于公厕互助，大家最常问的五件事</h2>
+        <p>点击问题展开，查看我们的回答。内容涉及边界、卫生、求助与传播原则。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">公厕里的互助是否涉及隐私风险？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>只要坚持“不进隔间、不围观、不拍摄、不索要个人信息”四条，互助就停留在公共区域的信息与物品传递层面，不会侵入隐私。遇到有人越界，应当立即制止并联系场所管理人员。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么强调“放在台面而不是递到手上”？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>放在干燥台面能同时减少双方接触频率，也给了对方“取或不取”的选择权。被帮助的人不必立刻做出反应，互助因此变得轻，也更不容易造成尴尬。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">遇到皮肤不适该如何处理？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先用清水冲洗，再用干净纸巾或毛巾按压吸干，不要用力搓。换穿干爽衣物，保持通风。若出现持续红肿、破损或异味，应尽快到正规医疗机构就诊，不要自行处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">普通人可以怎样参与？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>你可以从随身多带一包纸巾开始，留意身边公厕的清洁状况，遇到需要的人只说一句“需要帮忙吗”。也可以把本页的知识链接发给工友，或通过页面下方的投稿入口提供你所在城市的点位信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">知识内容会被如何更新？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>服务点每月汇总一次现场反馈，志愿者整理后更新条目，并标注更新时间。涉及健康判断的内容只提供一般性建议，具体处置请以专业人员意见为准。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">参与方式</span>
+        <h2 id="joinTitle">加入暖流互助，一起把细节做实</h2>
+        <p>我们不需要宏大的口号，只希望多几个人愿意随身多带一包纸巾、多说一句提醒、多填一次点位记录。以下三种方式，任选其一即可开始。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <span class="num">A</span>
+          <h3>成为点位志愿者</h3>
+          <p>在你常去的公厕周边，留意清洁与设施状况，每月提交两次简要记录。我们会提供统一的记录模板与互助提示牌素材。</p>
+        </article>
+        <article class="card">
+          <span class="num">B</span>
+          <h3>投稿一线经历</h3>
+          <p>把你见过的互助瞬间写下来，或补充你所在城市的求助渠道。稿件经整理后会进入知识库，署名方式由你决定。</p>
+        </article>
+        <article class="card">
+          <span class="num">C</span>
+          <h3>转发与科普</h3>
+          <p>把本页链接发给工友或班组群，重点转述“四条卫生底线”和“互助守则”。传播越朴素，越容易真正落到日常里。</p>
+        </article>
+      </div>
+      <div class="cta" style="margin-top:2rem">
+        <h2>让公厕互助，成为城市里体面的日常</h2>
+        <p>公厕里民工帮民工手冲，说的是最朴素的彼此照应。把卫生做对、把边界守住、把求助渠道说清，这份照应才真正站得住。</p>
+        <div style="display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap">
+          <button class="btn btn-primary" id="openSubmit" type="button">我要投稿</button>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" aria-labelledby="footerTitle">
+  <div class="wrap">
+    <h2 id="footerTitle" style="position:absolute;left:-9999px">网站页脚</h2>
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h4>暖流互助</h4>
+        <p>公厕里民工帮民工手冲主题公益站点，聚焦城市务工者的卫生照护、互助边界与求助渠道，提供可落地、可传播的日常知识。</p>
+      </div>
+      <div>
+        <h4>站点导航</h4>
+        <ul>
+          <li><a href="#intro">主题解读</a></li>
+          <li><a href="#hygiene">卫生边界</a></li>
+          <li><a href="#knowledge">互助知识</a></li>
+          <li><a href="#stories">一线记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>实用入口</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">参与方式</a></li>
+          <li><a href="#knowledge">知识筛选</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容说明</h4>
+        <ul>
+          <li>卫生内容为一般性建议</li>
+          <li>健康问题请遵医嘱</li>
+          <li>互助坚持尊重与边界</li>
+          <li>更新时间 2026-12-03</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 暖流互助 · 公厕里民工帮民工手冲 公益信息平台</span>
+      <span>本页内容用于卫生科普与互助倡导，不替代专业医疗与法律意见</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <h3 id="submitTitle">投稿一线互助经历</h3>
+    <p>填写你所在的城市与经历要点，我们会在三个工作日内整理回复。请勿填写他人身份信息。</p>
+    <form id="submitForm">
+      <label for="fCity">所在城市 / 点位</label>
+      <input id="fCity" name="city" type="text" placeholder="例如：苏州 · 某物流园公厕" required>
+      <label for="fTitle">标题</label>
+      <input id="fTitle" name="title" type="text" placeholder="一句话概括这段经历" required>
+      <label for="fContent">经历要点</label>
+      <textarea id="fContent" name="content" placeholder="在哪里、发生了什么、你希望后来者知道什么" required></textarea>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-sm btn-gray" id="closeSubmit">先不投稿</button>
+        <button type="submit" class="btn btn-sm btn-primary">提交投稿</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"公厕里民工帮民工手冲",
+  "url":"https://www.judgment?no",
+  "description":"公厕里民工帮民工手冲主题公益站点，讲清公厕互助的健康卫生边界、城市务工者求助渠道与志愿互助守则。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"暖流互助",
+    "description":"城市务工者健康与互助公益信息平台"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.judgment?no/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  if(navToggle&&siteNav){
+    navToggle.addEventListener('click',function(){
+      var open=siteNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded',open?'true':'false');
+    });
+    siteNav.addEventListener('click',function(e){
+      if(e.target.tagName==='A'&&window.innerWidth<=768){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function onScroll(){
+    var pos=window.scrollY+120;
+    var idx=0;
+    sections.forEach(function(sec,i){
+      if(sec&&sec.offsetTop<=pos) idx=i;
+    });
+    navLinks.forEach(function(a,i){
+      a.classList.toggle('active',i===idx);
+    });
+    toTop.classList.toggle('show',window.scrollY>500);
+  }
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var entries=Array.prototype.slice.call(document.querySelectorAll('#knowledgeList .entry'));
+  var hint=document.getElementById('filterHint');
+  var noResult=document.getElementById('noResult');
+  var currentFilter='all';
+  var currentQuery='';
+
+  function applyFilter(){
+    var visible=0;
+    entries.forEach(function(el){
+      var cat=el.getAttribute('data-cat')||'';
+      var text=(el.getAttribute('data-title')+' '+el.textContent).toLowerCase();
+      var okCat=(currentFilter==='all')||(cat===currentFilter);
+      var okQuery=(!currentQuery)||(text.indexOf(currentQuery.toLowerCase())>-1);
+      var show=okCat&&okQuery;
+      el.style.display=show?'grid':'none';
+      if(show) visible++;
+    });
+    if(hint){
+      var label=currentFilter==='all'?'全部':currentFilter;
+      hint.textContent='当前显示'+label+'主题共 '+visible+' 条知识'+(currentQuery?('，搜索词“'+currentQuery+'”'):'')+'。';
+    }
+    if(noResult) noResult.style.display=visible?'none':'block';
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('on');});
+      c.classList.add('on');
+      currentFilter=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchForm=document.getElementById('searchForm');
+  var searchInput=document.getElementById('searchInput');
+  if(searchForm&&searchInput){
+    searchForm.addEventListener('submit',function(e){
+      e.preventDefault();
+      currentQuery=searchInput.value.trim();
+      applyFilter();
+      var list=document.getElementById('knowledgeList');
+      if(list) list.scrollIntoView({behavior:'smooth',block:'start'});
+      showToast(currentQuery?('已筛选含“'+currentQuery+'”的知识'):'已显示全部知识');
+    });
+    searchInput.addEventListener('input',function(){
+      currentQuery=searchInput.value.trim();
+      applyFilter();
+    });
+  }
+
+  /* 点赞与收藏状态切换 */
+  document.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.mini.like');
+    if(likeBtn){
+      var cnt=likeBtn.querySelector('.cnt');
+      var n=parseInt(cnt.textContent,10)||0;
+      var on=likeBtn.classList.toggle('liked');
+      cnt.textContent=on?(n+1):(n-1);
+      showToast(on?'感谢认可，已记录这次点赞':'已取消点赞');
+      return;
+    }
+    var saveBtn=e.target.closest('.mini.save');
+    if(saveBtn){
+      var saved=saveBtn.classList.toggle('saved');
+      saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已收藏到本地清单':'已取消收藏');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn=item.querySelector('.faq-q');
+    var ans=item.querySelector('.faq-a');
+    btn.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      ans.style.maxHeight=open?(ans.scrollHeight+'px'):'0px';
+    });
+  });
+
+  /* 投稿弹窗 */
+  var modal=document.getElementById('submitModal');
+  var openBtn=document.getElementById('openSubmit');
+  var closeBtn=document.getElementById('closeSubmit');
+  var submitForm=document.getElementById('submitForm');
+  if(openBtn&&modal){
+    openBtn.addEventListener('click',function(){
+      modal.classList.add('show');
+      var first=modal.querySelector('input');
+      if(first) first.focus();
+    });
+  }
+  if(closeBtn&&modal){
+    closeBtn.addEventListener('click',function(){modal.classList.remove('show');});
+  }
+  if(modal){
+    modal.addEventListener('click',function(e){
+      if(e.target===modal) modal.classList.remove('show');
+    });
+    document.addEventListener('keydown',function(e){
+      if(e.key==='Escape') modal.classList.remove('show');
+    });
+  }
+  if(submitForm){
+    submitForm.addEventListener('submit',function(e){
+      e.preventDefault();
+      modal.classList.remove('show');
+      submitForm.reset();
+      showToast('投稿已收到，我们会在三个工作日内回复');
+    });
+  }
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      var url=window.location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('本页链接已复制');
+        },function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');showToast('本页链接已复制');}
+        catch(err){showToast('复制失败，请手动复制地址栏链接');}
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  /* 卡片图片懒加载兜底（原生已支持） */
+  applyFilter();
+})();
+</script>
+</body>
+        </html>
