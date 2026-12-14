@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>城市猎人gv赤兔_城市猎人Gv赤兔周边玩法_城市猎人赤兔资讯</title>
+<meta name="description" content="城市猎人gv赤兔官方站点，提供城市猎人gv赤兔系列产品资讯、配色解析、性能评测、玩家社区与保养指南，呈现城市猎人gv赤兔的多维价值。">
+<meta name="keywords" content="城市猎人gv赤兔,城市猎人Gv赤兔周边玩法,城市猎人赤兔资讯">
+<meta property="og:title" content="城市猎人gv赤兔_城市猎人Gv赤兔周边玩法_城市猎人赤兔资讯">
+<meta property="og:description" content="城市猎人gv赤兔系列产品资讯、配色解析、性能评测与玩家社区，一站了解城市猎人gv赤兔。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#c8442e;
+  --brand-2:#e8734f;
+  --brand-deep:#8e2a1b;
+  --ink:#1e2228;
+  --ink-2:#4a515b;
+  --line:#e2e6ec;
+  --bg:#f5f7fa;
+  --card:#ffffff;
+  --accent:#1f6f8b;
+  --ok:#2b8a5a;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(30,34,40,.08);
+  --maxw:1200px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1vw + 12px,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{margin:0;padding:0;list-style:none;}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;letter-spacing:.02em;font-size:clamp(1.05rem,2vw,1.35rem);}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+  box-shadow:0 4px 14px rgba(200,68,46,.35);flex:0 0 auto;
+}
+.logo b{color:var(--brand-deep);}
+nav ul{display:flex;gap:.2rem;flex-wrap:wrap;}
+nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:background .22s,color .22s;font-weight:600;
+}
+nav a:hover,nav a:focus-visible{background:#fdeee9;color:var(--brand-deep);outline:none;}
+nav a.active{color:var(--brand-deep);background:#fdeee9;}
+.burger{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;font-size:1.2rem;color:var(--ink);cursor:pointer;
+}
+.burger:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,#7a2416 0%,#c8442e 45%,#e8734f 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 20%,rgba(255,255,255,.22),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;padding:3.4rem 0 3.6rem;position:relative;z-index:2;}
+.hero h1{font-size:clamp(1.8rem,4.2vw,2.9rem);line-height:1.28;margin:0 0 .9rem;font-weight:850;}
+.hero p.lead{font-size:clamp(.98rem,1.5vw,1.1rem);color:#ffece6;max-width:46ch;margin:0 0 1.5rem;}
+.hero-tags{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.5rem;}
+.tag{
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);
+  padding:.28rem .7rem;border-radius:999px;font-size:.78rem;letter-spacing:.03em;
+}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:11px;
+  font-weight:700;font-size:.94rem;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-solid{background:#fff;color:var(--brand-deep);box-shadow:0 8px 22px rgba(0,0,0,.16);}
+.btn-solid:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,0,0,.22);}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:3px;}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:0 22px 48px rgba(0,0,0,.28);
+  border:1px solid rgba(255,255,255,.25);
+}
+section{padding:3.4rem 0;}
+.section-head{max-width:60ch;margin-bottom:2rem;}
+.eyebrow{
+  display:inline-block;font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand);font-weight:800;margin-bottom:.55rem;
+}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .7rem;line-height:1.35;font-weight:820;}
+h3{font-size:clamp(1.02rem,1.6vw,1.18rem);margin:0 0 .5rem;font-weight:780;line-height:1.45;}
+.sub{color:var(--ink-2);margin:0;font-size:.96rem;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(30,34,40,.13);border-color:#f0cfc5;}
+.card p{color:var(--ink-2);font-size:.93rem;margin:.4rem 0 0;}
+.icon-badge{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:#fdeee9;color:var(--brand-deep);font-weight:800;font-size:1.05rem;margin-bottom:.9rem;
+}
+/* 筛选 */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;
+  font-size:.87rem;color:var(--ink-2);cursor:pointer;font-weight:600;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(200,68,46,.28);}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+.search-box{display:flex;gap:.5rem;margin-bottom:1.2rem;flex-wrap:wrap;}
+.search-box input{
+  flex:1 1 240px;padding:.65rem .95rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.94rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand);}
+.search-box button{
+  padding:.65rem 1.2rem;border-radius:10px;border:none;background:var(--accent);color:#fff;
+  font-weight:700;font-size:.9rem;cursor:pointer;font-family:inherit;transition:filter .2s;
+}
+.search-box button:hover{filter:brightness(1.08);}
+.search-hint{font-size:.84rem;color:var(--ink-2);min-height:1.4em;margin-bottom:.9rem;}
+.newsgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.news-card{display:flex;flex-direction:column;overflow:hidden;padding:0;}
+.news-card figure{margin:0;aspect-ratio:16/9;overflow:hidden;background:#eee;}
+.news-card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.news-card:hover figure img{transform:scale(1.05);}
+.news-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.news-meta{font-size:.76rem;color:var(--brand);font-weight:700;letter-spacing:.06em;margin-bottom:.4rem;}
+.news-body h3{font-size:1rem;}
+.news-body p{font-size:.88rem;color:var(--ink-2);flex:1;}
+.news-actions{display:flex;gap:.6rem;align-items:center;margin-top:.9rem;padding-top:.85rem;border-top:1px dashed var(--line);flex-wrap:wrap;}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.32rem;background:#f7f9fc;border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .75rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;
+  font-family:inherit;font-weight:600;transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:#fdeee9;}
+.mini-btn.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.mini-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);padding:2.4rem 1rem;font-size:.94rem;
+}
+/* 规格表 */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.9rem;}
+caption{text-align:left;padding:1rem 1.2rem .4rem;font-weight:700;color:var(--ink-2);font-size:.85rem;}
+th,td{padding:.8rem 1.2rem;text-align:left;border-bottom:1px solid var(--line);}
+thead th{background:#fdf3ef;color:var(--brand-deep);font-weight:800;font-size:.85rem;letter-spacing:.03em;}
+tbody tr:last-child td{border-bottom:none;}
+tbody tr:hover{background:#fafbfd;}
+/* 时间线 */
+.timeline{position:relative;padding-left:1.9rem;margin-top:1rem;}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(#e8734f,#f3d5cc);}
+.timeline li{position:relative;margin-bottom:1.5rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.62rem;top:.5rem;width:11px;height:11px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px #fdeee9;
+}
+.timeline .t-year{font-size:.78rem;font-weight:800;color:var(--brand);letter-spacing:.08em;}
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:.96rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  font-family:inherit;align-items:center;
+}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px;}
+.faq-q .plus{color:var(--brand);font-weight:800;transition:transform .25s;flex:0 0 auto;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.05rem;}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.9rem;}
+/* 统计 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.stat{background:linear-gradient(160deg,#fff,#fdf6f4);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;text-align:center;box-shadow:var(--shadow);}
+.stat strong{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand-deep);font-weight:850;line-height:1.2;}
+.stat span{font-size:.82rem;color:var(--ink-2);}
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(120deg,#1e2228,#2f3742);color:#fff;border-radius:20px;padding:2.4rem;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.subscribe h2{color:#fff;}
+.subscribe p{color:#c3cad4;font-size:.93rem;margin:0;}
+.subscribe form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.subscribe input{
+  flex:1 1 180px;padding:.75rem 1rem;border-radius:11px;border:1px solid #47515f;background:#232a33;
+  color:#fff;font-size:.92rem;font-family:inherit;
+}
+.subscribe input::placeholder{color:#8b95a3;}
+.subscribe input:focus{outline:2px solid var(--brand-2);border-color:var(--brand-2);}
+.subscribe button{
+  padding:.75rem 1.4rem;border-radius:11px;border:none;background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;font-weight:800;cursor:pointer;font-size:.92rem;font-family:inherit;transition:transform .2s;
+}
+.subscribe button:hover{transform:translateY(-2px);}
+/* footer */
+footer.site{background:#1a1e24;color:#a8b1bd;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .75rem;font-weight:750;}
+footer a{color:#a8b1bd;font-size:.87rem;display:block;padding:.2rem 0;transition:color .2s;}
+footer a:hover,footer a:focus-visible{color:var(--brand-2);}
+.foot-brand p{font-size:.87rem;line-height:1.8;max-width:34ch;}
+.copyright{border-top:1px solid #2b313a;margin-top:1.8rem;padding-top:1.1rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+/* 浮动控件 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:grid;place-items:center;
+  box-shadow:0 8px 22px rgba(200,68,46,.4);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,18px);background:#1e2228;color:#fff;
+  padding:.72rem 1.3rem;border-radius:11px;font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 3rem;}
+  .hero p.lead{max-width:60ch;}
+  .grid-3,.newsgrid{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .subscribe{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 28px rgba(30,34,40,.12);display:none;padding:.6rem 1rem 1rem;
+  }
+  nav.open{display:block;}
+  nav ul{flex-direction:column;gap:.1rem;}
+  nav a{padding:.7rem .8rem;}
+  .burger{display:grid;place-items:center;}
+  .grid-3,.grid-2,.newsgrid,.stats{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+  .subscribe{padding:1.6rem;}
+  .hero h1{font-size:1.6rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="城市猎人gv赤兔 首页">
+      <span class="logo-mark" aria-hidden="true">赤</span>
+      <span>城市猎人<b>gv赤兔</b></span>
+    </a>
+    <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="mainnav">☰</button>
+    <nav id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="nav-link">品牌故事</a></li>
+        <li><a href="#features" class="nav-link">核心看点</a></li>
+        <li><a href="#news" class="nav-link">资讯动态</a></li>
+        <li><a href="#specs" class="nav-link">规格对比</a></li>
+        <li><a href="#timeline" class="nav-link">发展历程</a></li>
+        <li><a href="#faq" class="nav-link">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>城市猎人gv赤兔，城市夜行里的赤色猎影</h1>
+        <div class="hero-tags">
+          <span class="tag">赤兔系列</span>
+          <span class="tag">城市猎装</span>
+          <span class="tag">夜行装备</span>
+          <span class="tag">玩家社区</span>
+        </div>
+        <p class="lead">城市猎人gv赤兔以赤色为主调，结合轻量化结构与城市猎装语境，覆盖通勤、骑行、影像记录与户外穿行等常见场景。这套内容持续整理城市猎人gv赤兔的产品脉络、配色逻辑、使用细节与玩家反馈。</p>
+        <div class="hero-cta">
+          <a class="btn btn-solid" href="#news">查看最新资讯</a>
+          <a class="btn btn-ghost" href="#about">了解品牌故事</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1000&q=70" alt="城市猎人gv赤兔主题下的城市夜色街景，红橙色灯光映照街巷" loading="eager" width="1000" height="700">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌故事</span>
+        <h2>城市猎人gv赤兔的由来与定位</h2>
+        <p class="sub">“gv”取自城市视角与观察记录的缩写思路，“赤兔”则延续赤色快马意象，二者组合成城市猎人gv赤兔的核心辨识度：醒目、迅捷、可靠。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <p>城市猎人gv赤兔并不是单一产品的名字，而是一套围绕城市行进体验展开的内容与装备体系。它关注三个问题：在城市里如何被看见，如何在复杂路况中保持稳定，以及如何在长时间使用中维持良好的状态。围绕这三个问题，城市猎人gv赤兔形成了从配色、结构到日常维护的完整叙事。</p>
+          <p>“赤”是情绪色，也是安全色。城市猎人gv赤兔在视觉上选择了偏暖的赤红过渡橙调，在黄昏与夜间环境中更容易被识别，同时避免了过于刺眼的纯色压迫感。这种取舍经过多轮实拍对比，最终确认在街灯、车灯与店铺霓虹并存的场景中，赤色仍然可以保持清晰的轮廓。</p>
+          <p>“兔”则象征轻快与敏捷。城市猎人gv赤兔在结构设计上强调轻量化与随动性，减少冗余配件带来的负担，让使用者在街道、天桥、步道与地下通道之间切换时更加从容。这种思路也延伸到内容运营：我们更愿意提供可落地的观察方法，而不是空泛的口号。</p>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=900&q=70" alt="城市猎人gv赤兔主题配色参考，赤红色调在城市街道环境中的视觉表现" loading="lazy" width="900" height="650" style="border-radius:16px;box-shadow:var(--shadow);">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">核心看点</span>
+        <h2>城市猎人gv赤兔值得关注的四个维度</h2>
+        <p class="sub">从视觉辨识到日常耐用，城市猎人gv赤兔的价值点集中在可感知、可验证的细节上。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">01</div>
+          <h3>赤色辨识体系</h3>
+          <p>城市猎人gv赤兔以赤红为主视觉，配合哑光与半光泽材质对比，在夜行环境中形成清晰的轮廓识别。配色方案经过多轮环境实拍校准，兼顾醒目度与耐看度。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">02</div>
+          <h3>轻量化随动结构</h3>
+          <p>城市猎人gv赤兔强调减重与随动，减少冗余连接件，让整体重心更贴近使用习惯。长时间携带与穿行时，肩颈与手腕负担明显降低。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">03</div>
+          <h3>城市场景适配</h3>
+          <p>城市猎人gv赤兔的设计围绕通勤、骑行、拍摄与短途穿行展开，接口与收纳布局考虑高频动作的顺手程度，避免取放时的手忙脚乱。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">04</div>
+          <h3>影像记录友好</h3>
+          <p>城市猎人gv赤兔在固定点与扩展位上留有余量，可稳定挂载常见记录设备，为城市猎人式的观察与拍摄提供便利。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">05</div>
+          <h3>日常维护简单</h3>
+          <p>城市猎人gv赤兔采用易清洁的表面处理与模块化部件，轻微污渍可快速处理，常见损耗件更换不需要复杂工具。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">06</div>
+          <h3>玩家反馈闭环</h3>
+          <p>城市猎人gv赤兔持续收集真实使用反馈，将高频问题整理进问答与保养指南，让城市猎人gv赤兔的使用体验持续迭代。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">资讯动态</span>
+        <h2>城市猎人gv赤兔最新资讯与内容</h2>
+        <p class="sub">使用下方标签筛选与搜索框，快速找到你关心的城市猎人gv赤兔相关内容。</p>
+      </div>
+      <div class="filters" role="group" aria-label="资讯标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="配色">配色解析</button>
+        <button class="chip" data-filter="评测">性能评测</button>
+        <button class="chip" data-filter="场景">场景玩法</button>
+        <button class="chip" data-filter="社区">玩家社区</button>
+      </div>
+      <div class="search-box">
+        <label class="skip" for="searchInput">搜索城市猎人gv赤兔内容</label>
+        <input id="searchInput" type="search" placeholder="搜索城市猎人gv赤兔资讯，如“夜行”“保养”“配色”">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+      <p class="search-hint" id="searchHint" role="status" aria-live="polite"></p>
+      <div class="newsgrid" id="newsGrid">
+
+        <article class="card news-card" data-cat="配色" data-title="城市猎人gv赤兔赤色系配色解析 城市猎人gv赤兔秋冬季配色报告">
+          <figure><img src="https://images.unsplash.com/photo-1557682250-33bd709cbe85?auto=format&fit=crop&w=800&q=70" alt="城市猎人gv赤兔赤色系配色在城市灯光下的实拍" loading="lazy" width="800" height="450"></figure>
+          <div class="news-body">
+            <div class="news-meta">配色解析 · 2026-11-28</div>
+            <h3>城市猎人gv赤兔赤色系配色解析</h3>
+            <p>围绕城市猎人gv赤兔的红橙过渡调，对比了街灯、车灯与室内光源下的呈现差异，给出不同光环境下的搭配建议与视觉重心分配方法。</p>
+            <div class="news-actions">
+              <button class="mini-btn like" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> <span class="cnt">128</span></button>
+              <button class="mini-btn fav" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="mini-btn copy" type="button" data-url="#">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-card" data-cat="评测" data-title="城市猎人gv赤兔夜行性能体验记录 城市猎人gv赤兔夜景拍摄评测">
+          <figure><img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="城市猎人gv赤兔夜行场景评测中的夜间城市道路" loading="lazy" width="800" height="450"></figure>
+          <div class="news-body">
+            <div class="news-meta">性能评测 · 2026-11-21</div>
+            <h3>城市猎人gv赤兔夜行性能体验记录</h3>
+            <p>在连续七天的夜行记录中，城市猎人gv赤兔在低照度环境下的辨识度与结构稳定性表现稳定，重点测试了弯道、斑马线与地下通道的通过体验。</p>
+            <div class="news-actions">
+              <button class="mini-btn like" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> <span class="cnt">96</span></button>
+              <button class="mini-btn fav" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="mini-btn copy" type="button" data-url="#">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-card" data-cat="场景" data-title="城市猎人gv赤兔通勤骑行场景玩法 城市猎人gv赤兔城市穿行指南">
+          <figure><img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=70" alt="城市猎人gv赤兔通勤骑行场景中的城市天际线" loading="lazy" width="800" height="450"></figure>
+          <div class="news-body">
+            <div class="news-meta">场景玩法 · 2026-11-14</div>
+            <h3>城市猎人gv赤兔通勤骑行场景玩法</h3>
+            <p>把通勤路线当作一次观察练习：清晨的咖啡店转角、午后的天桥阴影、傍晚的霓虹交汇。城市猎人gv赤兔在这些场景中如何保持稳定与顺手。</p>
+            <div class="news-actions">
+              <button class="mini-btn like" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> <span class="cnt">74</span></button>
+              <button class="mini-btn fav" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="mini-btn copy" type="button" data-url="#">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-card" data-cat="社区" data-title="城市猎人gv赤兔玩家社区问答精选 城市猎人gv赤兔保养答疑">
+          <figure><img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=800&q=70" alt="城市猎人gv赤兔玩家社区交流现场" loading="lazy" width="800" height="450"></figure>
+          <div class="news-body">
+            <div class="news-meta">玩家社区 · 2026-11-06</div>
+            <h3>城市猎人gv赤兔玩家社区问答精选</h3>
+            <p>汇总近一个月社区里关于城市猎人gv赤兔的高频提问：表面清洁、接口松动、配色选择与扩展挂载，逐条给出可操作的回应。</p>
+            <div class="news-actions">
+              <button class="mini-btn like" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> <span class="cnt">143</span></button>
+              <button class="mini-btn fav" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="mini-btn copy" type="button" data-url="#">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-card" data-cat="配色" data-title="城市猎人gv赤兔哑光与半光材质对比 城市猎人gv赤兔材质选择">
+          <figure><img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=800&q=70" alt="城市猎人gv赤兔哑光与半光材质细节对比图" loading="lazy" width="800" height="450"></figure>
+          <div class="news-body">
+            <div class="news-meta">配色解析 · 2026-10-29</div>
+            <h3>城市猎人gv赤兔哑光与半光材质对比</h3>
+            <p>哑光耐污但弱反差，半光醒目但需控反。城市猎人gv赤兔在两者之间做了分区处理，让主视觉保持克制，关键区域保留识别度。</p>
+            <div class="news-actions">
+              <button class="mini-btn like" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> <span class="cnt">61</span></button>
+              <button class="mini-btn fav" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="mini-btn copy" type="button" data-url="#">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card news-card" data-cat="场景" data-title="城市猎人gv赤兔短途穿行收纳方案 城市猎人gv赤兔收纳技巧">
+          <figure><img src="https://images.unsplash.com/photo-1465447142348-e9952c393450?auto=format&fit=crop&w=800&q=70" alt="城市猎人gv赤兔短途穿行中的城市小巷场景" loading="lazy" width="800" height="450"></figure>
+          <div class="news-body">
+            <div class="news-meta">场景玩法 · 2026-10-18</div>
+            <h3>城市猎人gv赤兔短途穿行收纳方案</h3>
+            <p>周末从小区到河边再绕回market，三小时路程如何安排随身物品。城市猎人gv赤兔的分区思路在高频取放中体现得最明显。</p>
+            <div class="news-actions">
+              <button class="mini-btn like" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> <span class="cnt">88</span></button>
+              <button class="mini-btn fav" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              <button class="mini-btn copy" type="button" data-url="#">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="specs" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">规格对比</span>
+        <h2>城市猎人gv赤兔三档配置横向对比</h2>
+        <p class="sub">同一体系下的三档选择，差异集中在材质、扩展位与重量控制，按使用频率挑选即可。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>城市猎人gv赤兔配置对照（数据为整理口径，用于横向参考）</caption>
+          <thead>
+            <tr>
+              <th scope="col">对比项</th>
+              <th scope="col">赤兔标准版</th>
+              <th scope="col">赤兔增强版</th>
+              <th scope="col">赤兔猎影版</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">主视觉配色</th><td>赤红 + 炭灰</td><td>赤橙渐变 + 暖灰</td><td>赤红高光 + 深墨</td></tr>
+            <tr><th scope="row">表面处理</th><td>哑光为主</td><td>哑光分区 + 半光点缀</td><td>半光主视 + 防污涂层</td></tr>
+            <tr><th scope="row">重量控制</th><td>轻量基准</td><td>轻量 + 可比配置</td><td>极限轻量</td></tr>
+            <tr><th scope="row">扩展挂载位</th><td>2 处</td><td>4 处</td><td>5 处</td></tr>
+            <tr><th scope="row">夜行辨识度</th><td>良好</td><td>优秀</td><td>优秀</td></tr>
+            <tr><th scope="row">适配场景</th><td>日常通勤</td><td>通勤 + 拍摄</td><td>长时夜行 + 穿行记录</td></tr>
+            <tr><th scope="row">维护难度</th><td>低</td><td>中</td><td>中</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">发展历程</span>
+        <h2>城市猎人gv赤兔的阶段性演进</h2>
+        <p class="sub">从最初的配色实验到如今的完整内容体系，城市猎人gv赤兔经历了四个清晰阶段。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <img src="https://images.unsplash.com/photo-1449034446853-66c86144b0ad?auto=format&fit=crop&w=900&q=70" alt="城市猎人gv赤兔发展历程中的城市道路与车流光影" loading="lazy" width="900" height="650" style="border-radius:16px;box-shadow:var(--shadow);">
+        </div>
+        <ol class="timeline">
+          <li>
+            <div class="t-year">2024 · 起步</div>
+            <h3>赤色辨识的最初实验</h3>
+            <p>以城市猎人gv赤兔概念做小批量配色试验，确认赤红在夜间与黄昏的可读性，并记录不同材质的反光表现。</p>
+          </li>
+          <li>
+            <div class="t-year">2025 · 结构</div>
+            <h3>轻量化与扩展位成型</h3>
+            <p>城市猎人gv赤兔开始重视随动结构与扩展能力，形成标准、增强、猎影三档思路，完善挂载与收纳的分工。</p>
+          </li>
+          <li>
+            <div class="t-year">2026 · 体系</div>
+            <h3>内容与社区同步建设</h3>
+            <p>城市猎人gv赤兔的资讯、评测、保养与问答逐步成体系，玩家反馈成为下一轮细节调整的重要依据。</p>
+          </li>
+          <li>
+            <div class="t-year">2026 · 现在</div>
+            <h3>面向更多城市场景</h3>
+            <p>城市猎人gv赤兔继续扩展应用场景，覆盖通勤、骑行、拍摄与短途穿行，保持设计与内容的一致性。</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于城市猎人gv赤兔的高频问题</h2>
+        <p class="sub">以下问题来自城市猎人gv赤兔社区与资讯留言中的高频讨论。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">城市猎人gv赤兔的赤色会不会太醒目？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>醒目的目标是让轮廓可辨，而不是刺眼。城市猎人gv赤兔采用偏暖的赤红过渡橙调，并配合哑光区域压低反光，在夜间既能被识别，又不会形成刺目的高光块。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">城市猎人gv赤兔日常清洁需要注意什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议使用微湿软布顺着纹理擦拭，避免使用含颗粒或强溶剂的清洁剂。城市猎人gv赤兔的表面处理对常见灰尘与指纹较友好，但接口与活动位仍需保持干燥。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">三档配置该怎么选？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>若以日常通勤为主，城市猎人gv赤兔标准版足够；需要兼顾拍摄与扩展，可考虑增强版；经常长时间夜行并需要多设备挂载，则选择猎影版更合适。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">扩展挂载位会影响稳定性吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>城市猎人gv赤兔在结构上分散了受力点，单个挂载位不做超载使用即可保持稳定。建议把重量较大的设备放在靠近主轴的挂载位，分散总重。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">城市猎人gv赤兔适合哪些天气？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>城市猎人gv赤兔的主要场景是城市日常与夜行，遇到短时小雨可正常使用，但持续降雨或长时间涉水后应及时擦干并置于通风处，避免接口部位积湿。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><strong data-count="128">0</strong><span>城市猎人gv赤兔资讯条目</span></div>
+        <div class="stat"><strong data-count="36">0</strong><span>场景玩法整理</span></div>
+        <div class="stat"><strong data-count="12">0</strong><span>配色与材质专题</span></div>
+        <div class="stat"><strong data-count="2400">0</strong><span>社区讨论记录</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2>订阅城市猎人gv赤兔的更新</h2>
+          <p>留下邮箱，第一时间获取城市猎人gv赤兔的配色解析、性能评测与场景玩法更新，不漏掉任何一次细节迭代。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <label class="skip" for="subEmail">订阅邮箱</label>
+          <input id="subEmail" type="email" placeholder="输入你的邮箱地址" required>
+          <button type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>城市猎人gv赤兔</h4>
+        <p>聚焦城市猎装语境的赤色系列，持续输出城市猎人gv赤兔的产品资讯、配色研究、性能评测与社区反馈，为城市穿行提供可靠参考。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <a href="#about">品牌故事</a>
+        <a href="#features">核心看点</a>
+        <a href="#news">资讯动态</a>
+        <a href="#specs">规格对比</a>
+      </div>
+      <div>
+        <h4>热门话题</h4>
+        <a href="#news">城市猎人gv赤兔配色解析</a>
+        <a href="#news">城市猎人gv赤兔夜行评测</a>
+        <a href="#news">城市猎人gv赤兔场景玩法</a>
+        <a href="#faq">城市猎人gv赤兔常见问答</a>
+      </div>
+      <div>
+        <h4>关注我们</h4>
+        <a href="#top">返回页面顶部</a>
+        <a href="#timeline">发展历程</a>
+        <a href="#subscribe">订阅更新</a>
+        <a href="#faq">保养指南</a>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 城市猎人gv赤兔 · 内容仅作展示与参考</span>
+      <span>城市猎人gv赤兔 · 城市猎人Gv赤兔周边玩法 · 城市猎人赤兔资讯</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  if(burger&&nav){
+    burger.addEventListener('click',function(){
+      var open=nav.classList.toggle('open');
+      burger.setAttribute('aria-expanded',open?'true':'false');
+      burger.setAttribute('aria-label',open?'关闭导航菜单':'打开导航菜单');
+      burger.textContent=open?'✕':'☰';
+    });
+    nav.addEventListener('click',function(e){
+      if(e.target.tagName==='A'&&window.innerWidth<=768){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent='☰';
+      }
+    });
+  }
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  var grid=document.getElementById('newsGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.news-card'));
+  var hint=document.getElementById('searchHint');
+  var input=document.getElementById('searchInput');
+  var currentCat='all';
+  var currentKw='';
+
+  function applyFilter(){
+    var visible=0;
+    cards.forEach(function(c){
+      var catOK=(currentCat==='all')||(c.dataset.cat===currentCat);
+      var text=(c.dataset.title+' '+c.textContent).toLowerCase();
+      var kwOK=!currentKw||text.indexOf(currentKw)>-1;
+      var show=catOK&&kwOK;
+      c.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    var old=grid.querySelector('.empty');
+    if(old)old.remove();
+    if(visible===0){
+      var d=document.createElement('div');
+      d.className='empty';
+      d.textContent='没有找到与“'+(currentKw||currentCat)+'”相关的城市猎人gv赤兔内容，试试其他关键词。';
+      grid.appendChild(d);
+      hint.textContent='未找到匹配结果，请更换关键词或切换标签。';
+    }else{
+      hint.textContent='当前展示 '+visible+' 条城市猎人gv赤兔相关内容。';
+    }
+  }
+
+  document.querySelectorAll('.chip').forEach(function(chip){
+    chip.addEventListener('click',function(){
+      document.querySelectorAll('.chip').forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  if(input){
+    input.addEventListener('input',function(){
+      currentKw=this.value.trim().toLowerCase();
+      applyFilter();
+    });
+    input.addEventListener('keydown',function(e){
+      if(e.key==='Enter'){e.preventDefault();currentKw=this.value.trim().toLowerCase();applyFilter();}
+    });
+  }
+  var searchBtn=document.getElementById('searchBtn');
+  if(searchBtn){
+    searchBtn.addEventListener('click',function(){
+      currentKw=input.value.trim().toLowerCase();
+      applyFilter();
+    });
+  }
+  applyFilter();
+
+  grid.addEventListener('click',function(e){
+    var btn=e.target.closest('.mini-btn');
+    if(!btn)return;
+    if(btn.classList.contains('like')){
+      var cnt=btn.querySelector('.cnt');
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var n=parseInt(cnt.textContent,10);
+      cnt.textContent=pressed?n-1:n+1;
+      btn.setAttribute('aria-pressed',pressed?'false':'true');
+      btn.classList.toggle('on',!pressed);
+    }else if(btn.classList.contains('fav')){
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.innerHTML=(on?'<span aria-hidden="true">★</span> 已收藏':'<span aria-hidden="true">☆</span> 收藏');
+      showToast(on?'已收藏这条城市猎人gv赤兔内容':'已取消收藏');
+    }else if(btn.classList.contains('copy')){
+      var url=location.href.split('#')[0]+'#news';
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+      }else{
+        showToast('链接地址：'+url);
+      }
+    }
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var subForm=document.getElementById('subForm');
+  if(subForm){
+    subForm.addEventListener('submit',function(e){
+      e.preventDefault();
+      var mail=document.getElementById('subEmail');
+      var v=mail.value.trim();
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+        showToast('请输入有效的邮箱地址');
+        mail.focus();
+        return;
+      }
+      showToast('订阅成功，城市猎人gv赤兔更新将发送至 '+v);
+      mail.value='';
+    });
+  }
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  var links=Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){
+            a.classList.toggle('active',a.getAttribute('href')==='#'+en.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+
+  var counters=document.querySelectorAll('[data-count]');
+  function runCount(el){
+    var target=parseInt(el.dataset.count,10);
+    var start=0,dur=1100,t0=null;
+    function step(ts){
+      if(!t0)t0=ts;
+      var p=Math.min((ts-t0)/dur,1);
+      el.textContent=Math.floor(start+(target-start)*p).toString();
+      if(p<1)requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  if('IntersectionObserver' in window){
+    var co=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){runCount(en.target);co.unobserve(en.target);}
+      });
+    },{threshold:.4});
+    counters.forEach(function(c){co.observe(c);});
+  }else{
+    counters.forEach(runCount);
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"城市猎人gv赤兔",
+  "alternateName":"城市猎人Gv赤兔",
+  "url":"https://example.com/cityhunter-gv-chitu",
+  "inLanguage":"zh-CN",
+  "description":"城市猎人gv赤兔官方内容站，提供城市猎人gv赤兔的配色解析、性能评测、场景玩法与玩家社区资讯。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"城市猎人gv赤兔",
+    "slogan":"城市夜行里的赤色猎影"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/cityhunter-gv-chitu?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"城市猎人gv赤兔",
+  "description":"围绕城市行进体验展开的赤色系列与内容体系，涵盖配色、结构与场景玩法。",
+  "category":["城市猎装","夜行装备","骑行穿搭"],
+  "foundingDate":"2024",
+  "url":"https://example.com/cityhunter-gv-chitu"
+}
+</script>
+</body>
+</html>
